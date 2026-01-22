@@ -166,7 +166,7 @@ Just like Silver Wolf who excels at infiltrating digital systems and cracking co
 ## 🌌 Repository Structure
 
 ```
-LappungCTF-Vol2.0/
+LappungCTF/
 ├── pdf/
 │   └── [Writeups] LappungCTF Vol 2.0 - Muhammad Rizqi Wiransyah.pdf
 └── README.md
